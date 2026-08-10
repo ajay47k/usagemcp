@@ -1,0 +1,19 @@
+You are currently using your subscription to power your Claude Code usage
+
+Current session: 43% used · resets Aug 9, 2:10am (America/Los_Angeles)
+Current week (all models): 61% used · resets Aug 16, 1pm (America/Los_Angeles)
+Current week (Opus): 12% used · resets Aug 16, 1pm (America/Los_Angeles)
+
+What's contributing to your limits usage?
+Approximate, based on local sessions on this machine — does not include other devices or claude.ai. Behaviors are independent characteristics, not a breakdown.
+
+Last 24h · 298 requests · 5 sessions
+  90% of your usage came from subagent-heavy sessions
+  75% of your usage came from sessions active for 8+ hours
+  25% of your usage was at >150k context
+  Top subagents: general-purpose 10%
+
+Last 7d · 1,874 requests · 12 sessions
+  71% of your usage came from sessions active for 8+ hours
+  43% of your usage came from subagent-heavy sessions
+  Top skills: /example-skill 7%

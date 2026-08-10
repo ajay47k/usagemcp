@@ -1,0 +1,41 @@
+{
+  "name": "usagemcp",
+  "version": "1.0.0",
+  "description": "MCP server that reports how much of your Claude subscription limit is used, on demand, from inside a chat.",
+  "main": "server.js",
+  "bin": {
+    "usagemcp": "server.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "selftest": "node server.js --selftest"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "server.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "usage",
+    "rate-limit",
+    "quota"
+  ],
+  "author": "Ajay Sengar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajay47k/usagemcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ajay47k/usagemcp/issues"
+  },
+  "homepage": "https://github.com/ajay47k/usagemcp#readme"
+}

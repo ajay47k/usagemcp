@@ -1,0 +1,3 @@
+# server.js has a shebang and is exposed as a bin, so CRLF would break it on
+# Unix. Normalise everything to LF in the repository.
+* text=auto eol=lf
