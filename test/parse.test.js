@@ -36,7 +36,7 @@ test("reads each period's request and session counts, commas included", () => {
     periods.map((p) => [p.period, p.requests, p.sessions]),
     [
       ["24h", 298, 5],
-      ["7d", 1874, 12],
+      ["7d", 1200, 20],
     ]
   );
 });

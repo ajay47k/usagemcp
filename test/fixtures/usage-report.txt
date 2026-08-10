@@ -13,7 +13,7 @@ Last 24h · 298 requests · 5 sessions
   25% of your usage was at >150k context
   Top subagents: general-purpose 10%
 
-Last 7d · 1,874 requests · 12 sessions
-  71% of your usage came from sessions active for 8+ hours
-  43% of your usage came from subagent-heavy sessions
+Last 7d · 1,200 requests · 20 sessions
+  60% of your usage came from sessions active for 8+ hours
+  40% of your usage came from subagent-heavy sessions
   Top skills: /example-skill 7%
